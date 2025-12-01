@@ -1,0 +1,100 @@
+{
+  "products" : [
+    {
+      "name" : "Apple",
+      "description" : "Apples are nutritious. Apples may be good for weight loss. apples may be good for your heart. As part of a healtful and varied diet.",
+      "nutritions" : "100 gr",
+      "rating" : 5,
+      "quantity" : "5 kg",
+      "images" : [
+        "https://i5.walmartimages.com/seo/Fresh-Red-Delicious-Apple-Each_7320e63a-de46-4a16-9b8c-526e15219a12_3.e557c1ad9973e1f76f512b34950243a3.jpeg?odnHeight=768&odnWidth=768&odnBg=FFFFFF",
+        "https://ripeme.com/wp-content/uploads/RF-10008-RIPE-ORGANIC-ORGANIC-APPLE-GALA.jpg",
+        "https://i5.walmartimages.com/seo/Fresh-Granny-Smith-Apple-Each_bf2ec88a-2f36-41f2-93d3-c3161772733d_1.cdc913433c6acc6bf9201dc1fa86bac9.jpeg"
+      ]
+    },
+    {
+      "name": "Banana",
+      "description": "Bananas are a good source of potassium and fiber. They may support heart health and provide quick energy. As part of a balanced diet, bananas are nutritious and convenient.",
+      "nutritions": "100 gr",
+      "rating": 5,
+      "quantity": "5 kg",
+      "images": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLWh-E-5rCitwZiTaKzesMB6kupUh0TRu1FQ&s",
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYT82hbdpFNXCQ3WJi4OzGWgjgYSC5vojTDe3ihlsH9XhRxBFu6WZvcm6-ttlvdkfyDrE&usqp=CAU",
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsaLnweSxP4gjX1S_LhUXnfJrGuPaij3Sc5HBd0yfCXKyCaihDU3JWlAQ0gSYdxMvIqrA&usqp=CAU"
+      ]
+    },
+    {
+      "name": "Orange",
+      "description": "Oranges are rich in vitamin C and antioxidants. They support the immune system and overall health.",
+      "nutritions": "100 gr",
+      "rating": 4,
+      "quantity": "3 kg",
+      "images": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsa3K1PkfEgVzc6JeayE-uGwejpsBDBbVBUw&s",
+        "https://www.quanta.org/orange/orange.jpg",
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShl8oPxRJr5cULwd_kWZ1jNciiJO3Wj8p_AQUtfnZNN_-Ln7_MHi3kk2_FO1Bphb_jfQw&usqp=CAU"
+      ]
+    },
+    {
+      "name": "Mango",
+      "description": "Mangoes are sweet, juicy fruits rich in vitamin A and antioxidants.",
+      "nutritions": "100 gr",
+      "rating": 5,
+      "quantity": "2 kg",
+      "images": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSe4OzPMUZFtQ-TJxNf5k37h07WhwkJjgkezQ&s",
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtM9mtMafelCMstU9ixTmR-Lu8nczbmCjevU-4K3IlWUM-AOJsrVqAozOkyt-5ENNOBls&usqp=CAU",
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS771DNMWIgvsTtdBdcXAe1Y1k1JeNiRZqaphkmCgctK16vyCRKxcMaMu-m9TriLYOs2k4&usqp=CAU"
+      ]
+    },
+    {
+      "name": "Pineapple",
+      "description": "Pineapple contains bromelain, supports digestion, and is rich in Vitamin C.",
+      "nutritions": "100 gr",
+      "rating": 4,
+      "quantity": "1 pc",
+      "images": [
+        "https://www.dole.com/sites/default/files/styles/1024w768h-80/public/media/2025-01/pineaple.png?itok=6P-hraWo-o1Nbx-ho",
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShhLpzQNRULGfiNnlaK-KhxJUdqrSjNSd_qkqjvtGwNBxxz0lNqHmYTT8oU-ViJ63a8QE&usqp=CAU",
+        "https://www.dole.com/sites/default/files/styles/1024w768h-80/public/media/2025-01/organic%20pineaple.png?itok=4wB5t6Tk-24IDL_Zc"
+      ]
+    },
+    {
+      "name": "Strawberry",
+      "description": "Strawberries are packed with vitamin C and antioxidants.",
+      "nutritions": "100 gr",
+      "rating": 5,
+      "quantity": "500 gr",
+      "images": [
+        "https://www.calgiant.com/wp-content/uploads/2021/08/berry-iso-straw-1-878x1024.png",
+        "https://assets.bonappetit.com/photos/58dbf6c8a6614f6f50816994/1:1/w_2594,h_2594,c_limit/20170323%20MOB6231_FINAL_crop.jpg",
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTV6rtnSekoY0B0ueUTib4gSvJNM-RUfb_VuHHGZIhL464iRRWm6Inol9VTBo4p3QS0M-Y&usqp=CAU"
+      ]
+    },
+    {
+      "name": "Watermelon",
+      "description": "Watermelon is hydrating and rich in vitamins A and C.",
+      "nutritions": "100 gr",
+      "rating": 4,
+      "quantity": "1 pc",
+      "images": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPFy7p_ELMgmxwQe80bbkyZAHt6hpG44OVsQ&s",
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHX1RlroMAZdUeFKgGA9Tslk0YLjDEu-5VL62Uwtj_o2gohvBGc3rGYte6JMUIGD980ok&usqp=CAU",
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDXNzlBGofg9B8VSNH3FPSHIQF5MRolax3GV88BkRrvNnwwrK1WT10QznE_ILeFIk_41E&usqp=CAU"
+      ]
+    },
+    {
+      "name": "Lemon",
+      "description": "Lemons support immunity and digestion and contain vitamin C.",
+      "nutritions": "100 gr",
+      "rating": 4,
+      "quantity": "1 kg",
+      "images": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgRGG1Eub12Dj_Gph5xtVcQZrnOkeujLfleQ&s",
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYLNI-BuFVVYkjoOYj78NYAHh_c2eF_ifqK36yxdieHgfTVuWyNVKf5wSZMBv4aUPdG5A&usqp=CAU",
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOkk0s2CgCxM3KFpi-08Ixy7MRAyZZRhfZSmgmx5twkJk0V2s39LVg3TMnwpL9T9Paz-Q&usqp=CAU"
+      ]
+    }
+  ]
+}
